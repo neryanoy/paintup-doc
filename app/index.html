@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Paintup - Login</title>
+<style>body{font-family:system-ui,sans-serif;max-width:480px;margin:12vh auto;padding:0 20px;text-align:center;color:#222}</style></head>
+<body><h2>Paintup</h2><p id="m">Opening Paintup...</p>
+<script>
+fetch("../tunnel.json?"+Date.now()).then(function(r){return r.json()}).then(function(t){
+ location.replace(t.url+"/");
+}).catch(function(){document.getElementById("m").textContent="Paintup is starting up. Please try again in a minute.";});
+</script></body></html>
